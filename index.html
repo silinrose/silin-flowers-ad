@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SILIN ADVERTISING — نظام الطلب الذاتي وإدارة الطلبات لمحلات الورد والهدايا</title>
+<meta property="og:title" content="نظام الطلب الذاتي وإدارة الطلبات لمحلات الورد والهدايا — SILIN ADVERTISING">
+<meta property="og:description" content="نظام رقمي متكامل لتطوير آلية البيع وتوحيد استقبال الطلبات داخل محلات الورد والهدايا وخارجها.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;color:#3d2b30;line-height:1.95;
+background:
+radial-gradient(ellipse 180px 90px at 8% 12%,rgba(244,167,185,.28),transparent 70%),
+radial-gradient(ellipse 140px 70px at 94% 30%,rgba(244,167,185,.24),transparent 70%),
+radial-gradient(ellipse 200px 100px at 6% 58%,rgba(248,200,212,.26),transparent 70%),
+radial-gradient(ellipse 150px 80px at 96% 78%,rgba(244,167,185,.22),transparent 70%),
+radial-gradient(ellipse 120px 60px at 50% 92%,rgba(248,200,212,.2),transparent 70%),
+linear-gradient(180deg,#fff7f9,#fdf1f4 45%,#fff9fa)}
+.wrap{max-width:640px;margin:0 auto;padding:0 18px 116px;position:relative}
+.hero{background:linear-gradient(160deg,#c40e38,#B50931 55%,#8f0726);color:#fff;text-align:center;padding:34px 20px 40px;border-radius:0 0 44px 44px;box-shadow:0 16px 38px rgba(181,9,49,.22);position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,205,218,.35),transparent 70%)}
+.hero::before{width:280px;height:280px;top:-150px;right:-90px}
+.hero::after{width:230px;height:230px;bottom:-140px;left:-70px}
+.hero img{width:190px;max-width:60%;filter:brightness(0) invert(1);position:relative;z-index:1}
+.hero h1{font-size:26px;line-height:1.6;margin-top:16px;position:relative;z-index:1}
+.card{background:rgba(255,255,255,.94);border:1px solid #f6dbe2;border-radius:24px;padding:22px 22px 14px;margin:22px 0;box-shadow:0 10px 30px rgba(181,9,49,.07)}
+.intro{font-size:17px;text-align:center;padding:26px 8px 4px}
+.card p{font-size:16.5px;margin-bottom:12px}
+h2{color:#B50931;font-size:21px;margin:6px 0 14px;text-align:center}
+ul{list-style:none}
+li{background:#fff;border:1px solid #f8e3e9;border-right:4px solid #e58aa2;border-radius:16px;padding:11px 16px;margin:10px 0;font-size:16px;box-shadow:0 3px 12px rgba(181,9,49,.05)}
+.strong{background:linear-gradient(150deg,#B50931,#8f0726);color:#fff;border-radius:24px;padding:24px 22px;text-align:center;font-size:17.5px;margin:26px 0 8px;box-shadow:0 14px 32px rgba(181,9,49,.2)}
+.flip{max-width:420px;margin:30px auto 10px;perspective:1200px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.flip-inner{position:relative;width:100%;aspect-ratio:3/4;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.4,.15,.2,1)}
+.flip.flipped .flip-inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:26px;overflow:hidden;background:#fff;box-shadow:0 16px 38px rgba(181,9,49,.16);border:1px solid #f6dbe2}
+.face.back{transform:rotateY(180deg)}
+.face img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.face .tag{position:absolute;top:14px;left:14px;background:#B50931;color:#fff;font-weight:700;font-size:16px;padding:4px 16px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+.face .hint{position:absolute;bottom:14px;right:50%;transform:translateX(50%);background:rgba(61,43,48,.85);color:#fff;font-size:14px;padding:4px 16px;border-radius:999px;white-space:nowrap}
+.enter{max-width:420px;margin:28px auto 6px;text-align:center;padding:0 8px}
+.enter p{font-size:19px;font-weight:700;color:#3d2b30;margin:0 0 14px}
+.enter a{display:block;text-decoration:none;font-size:18px;font-weight:700;padding:15px 18px;border-radius:999px;color:#fff}
+.enter a.cust{background:linear-gradient(150deg,#c40e38,#B50931);box-shadow:0 10px 24px rgba(181,9,49,.25);margin:0 0 24px}
+.enter a.adm{background:#3d2b30;box-shadow:0 10px 24px rgba(61,43,48,.22)}
+.video-box{max-width:340px;margin:32px auto 6px;text-align:center}
+.video-box video{width:100%;display:block;background:#2b1a1f;aspect-ratio:9/16;object-fit:contain;border-radius:26px;box-shadow:0 16px 38px rgba(181,9,49,.18)}
+.end{text-align:center;padding:26px 0 6px}
+.end img{width:170px;max-width:55%}
+.end .name{font-size:18px;font-weight:800;letter-spacing:1px;margin-top:10px;color:#3d2b30}
+.end a.site{color:#B50931;text-decoration:none;font-weight:700;direction:ltr;display:inline-block}
+.fb{position:fixed;bottom:0;right:0;left:0;background:#B50931;color:#fff;text-align:center;text-decoration:none;font-size:18px;font-weight:700;padding:16px;box-shadow:0 -4px 16px rgba(181,9,49,.25);z-index:10}
+</style>
+</head>
+<body>
+<div class="hero">
+<img src="silin-logo-transparent.png" alt="SILIN ADVERTISING">
+<h1>نظام الطلب الذاتي وإدارة الطلبات لمحلات الورد والهدايا</h1>
+</div>
+<div class="wrap">
+<p class="intro">تقدم شركة SILIN نظامًا رقميًا متكاملًا، مصممًا خصيصًا لتطوير آلية البيع وتوحيد استقبال الطلبات داخل محلات الورد والهدايا وخارجها.</p>
+<div class="card">
+<h2>كيف يعمل النظام؟</h2>
+<p>عند تواصل العميل عبر واتساب أو ماسنجر، يتم إرسال الرابط الخاص بالمحل إليه، ليتمكن من تصفح الباقات واختيار عدد الورود والتغليف والإضافات، ومعرفة السعر النهائي تلقائيًا، ثم تأكيد طلبه.</p>
+<p>أما داخل المحل، فيمكن للعميل مسح رمز QR وإتمام طلبه بنفسه من خلال هاتفه، دون الحاجة إلى تحميل تطبيق أو حساب الأسعار يدويًا.</p>
+<p>تصل جميع الطلبات إلى واجهة الإدارة بكامل تفاصيلها، ليتمكن الموظفون من مراجعتها وتجهيزها بكل سهولة.</p>
+</div>
+<div class="card">
+<h2>ماذا يستفيد محلك من النظام؟</h2>
+<ul>
+<li>توحيد استقبال جميع الطلبات في واجهة واحدة.</li>
+<li>تقليل الحاجة إلى موظفين لاستقبال الطلبات.</li>
+<li>توفير الوقت المستغرق في الرد على الاستفسارات المتكررة.</li>
+<li>احتساب أسعار الباقات والإضافات تلقائيًا.</li>
+<li>تقليل الأخطاء الناتجة عن الطلبات الشفهية والمحادثات.</li>
+<li>استقبال الطلبات على مدار الساعة.</li>
+<li>تنظيم العمل ورفع كفاءة الموظفين.</li>
+<li>تقديم تجربة شراء عصرية واحترافية للعملاء.</li>
+</ul>
+</div>
+<p class="intro">يُخصص النظام بالكامل بهوية محلك، بما يشمل الاسم والشعار والألوان والرابط الإلكتروني الخاص بك.</p>
+<div class="strong">ليس مجرد متجر إلكتروني، بل نظام متكامل يعيد تنظيم آلية البيع واستقبال الطلبات في محلك.</div>
+<div class="flip" id="flip" role="button" aria-label="بطاقة واجهتي العميل والإدارة، انقر لقلب البطاقة">
+<div class="flip-inner">
+<div class="face front">
+<img src="customer.png" alt="واجهة العميل">
+<span class="tag">واجهة العميل</span>
+<span class="hint">انقر لقلب البطاقة</span>
+</div>
+<div class="face back">
+<img src="admin.png" alt="واجهة الإدارة">
+<span class="tag">واجهة الإدارة</span>
+<span class="hint">انقر لقلب البطاقة</span>
+</div>
+</div>
+</div>
+<div class="enter">
+<p>يمكنك الاطلاع والتصفح في واجهة العملاء المخصصة للعرض</p>
+<a class="cust" href="https://silinrose.github.io/demo/" target="_blank" rel="noopener">دخول واجهة العملاء</a>
+<p>واجهة الإدارة</p>
+<a class="adm" href="https://silinrose.github.io/demo/admin.html" target="_blank" rel="noopener">دخول واجهة الإدارة</a>
+</div>
+<div class="video-box">
+<video src="silin-flowers-ad60-v2.mp4" controls autoplay muted loop playsinline preload="metadata"></video>
+</div>
+<div class="end">
+<img src="silin-logo-transparent.png" alt="SILIN ADVERTISING">
+<div class="name">SILIN ADVERTISING</div>
+<a class="site" href="https://www.silin.com.ly">silin.com.ly</a>
+</div>
+</div>
+<a class="fb" href="https://www.facebook.com/100063526661862" target="_blank" rel="noopener">تابعنا على فيسبوك — SILIN ADVERTISING</a>
+<script>
+document.getElementById('flip').addEventListener('click',function(){this.classList.toggle('flipped')});
+</script>
+</body>
+</html>
